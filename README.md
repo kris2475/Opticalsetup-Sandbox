@@ -21,7 +21,7 @@ I use OpticalSetup as an **interactive physics whiteboard** to rapidly test and 
 <p align="center">
   <img src="Opticalsetup/Recording2026-12-10152024-ezgif.com-optimize%20(1).gif" width="750" alt="OpticalSetup Interactive Simulation">
   <br>
-  <em>Figure 2: Real-time ray-tracing behavior while adjusting optical elements on the workbench.</em>
+  <em>Figure 2: Real-time ray-tracing behaviour while adjusting optical elements on the workbench.</em>
 </p>
 
 ## Repository Structure
