@@ -2,6 +2,8 @@
 
 A sandbox and reference repository for exploring geometric optics, beam paths, and component layouts using **OpticalSetup**.
 
+opticalsetup.com
+
 <p align="center">
   <img src="Opticalsetup/Screenshot%202026-12-10%20154141.png" width="750" alt="OpticalSetup Workbench Overview">
   <br>
