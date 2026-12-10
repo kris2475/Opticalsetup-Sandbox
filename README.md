@@ -3,7 +3,7 @@
 A sandbox and reference repository for exploring geometric optics, beam paths, and component layouts using **[OpticalSetup](https://opticalsetup.com)**.
 
 <p align="center">
-  <img src="Opticalsetup/Screenshot%202026-12-10%20154141.png" width="750" alt="OpticalSetup Workbench Overview">
+  <img src="Opticalsetup1/Screenshot 2026-12-10 163331.png" width="750" alt="OpticalSetup Workbench Overview">
   <br>
   <em>Figure 1: OpticalSetup workbench showing the component layout and initial ray-tracing configuration.</em>
 </p>
