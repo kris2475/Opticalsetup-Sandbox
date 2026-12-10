@@ -19,7 +19,7 @@ I use [OpticalSetup](https://opticalsetup.com) as an **interactive physics white
 ## Interactive Layout Demo
 
 <p align="center">
-  <img src="Opticalsetup/Recording2026-12-10152024-ezgif.com-optimize%20(1).gif" width="750" alt="OpticalSetup Interactive Simulation">
+  <img src="Opticalsetup1/Recording2026-12-10163121-ezgif.com-video-to-gif-converter.gif" width="750" alt="OpticalSetup Interactive Simulation">
   <br>
   <em>Figure 2: Real-time ray-tracing behaviour while adjusting optical elements on the workbench.</em>
 </p>
